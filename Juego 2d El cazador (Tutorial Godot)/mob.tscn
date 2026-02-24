@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://btsslkfht7hhs"]
+
+[ext_resource type="Script" uid="uid://ypm6a5avfq4a" path="res://mob.gd" id="1_1qmh0"]
+[ext_resource type="Texture2D" uid="uid://hp1uju6o027x" path="res://art/Attack3.png" id="4_gfurk"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ieysi"]
+atlas = ExtResource("4_gfurk")
+region = Rect2(0, 50, 150, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cixyi"]
+atlas = ExtResource("4_gfurk")
+region = Rect2(150, 50, 150, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7ulmv"]
+atlas = ExtResource("4_gfurk")
+region = Rect2(300, 50, 150, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pcqmr"]
+atlas = ExtResource("4_gfurk")
+region = Rect2(450, 50, 150, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jbnni"]
+atlas = ExtResource("4_gfurk")
+region = Rect2(600, 50, 150, 50)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yscv0"]
+atlas = ExtResource("4_gfurk")
+region = Rect2(750, 50, 150, 50)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yscv0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ieysi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cixyi")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7ulmv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pcqmr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jbnni")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yscv0")
+}],
+"loop": true,
+"name": &"mob",
+"speed": 7.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_eqsov"]
+radius = 33.0
+height = 66.0
+
+[node name="Mob" type="RigidBody2D" unique_id=848022506 groups=["mobs"]]
+collision_mask = 0
+gravity_scale = 0.0
+script = ExtResource("1_1qmh0")
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=688160906]
+position = Vector2(-5, 0)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_yscv0")
+animation = &"mob"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=988577572]
+rotation = 1.4523723
+shape = SubResource("CapsuleShape2D_eqsov")
+
+[node name="VisibleOnScreenEnabler2D" type="VisibleOnScreenEnabler2D" parent="." unique_id=894715930]

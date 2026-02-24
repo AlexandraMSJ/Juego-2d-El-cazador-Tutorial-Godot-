@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://w2433y5meonl"
+path="res://.godot/imported/14. Sacred Springs.mp3-ff51538780ffea96909776e6653aab0a.mp3str"
+
+[deps]
+
+source_file="res://art/14. Sacred Springs.mp3"
+dest_files=["res://.godot/imported/14. Sacred Springs.mp3-ff51538780ffea96909776e6653aab0a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
